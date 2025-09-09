@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onike Abdullahi - Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1 class="logo">Onike</h1>
+
+      <!-- Hamburger Menu -->
+      <div class="hamburger" id="hamburger">
+        ☰
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Hi, I'm Onike </h2>
+    <p>A Frontend Developer specializing in HTML & CSS</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="Snapchat-153158718.jpg" alt="Onike Abdullahi" class="profile-pic">
+      <p>
+        I’m <strong>Onike Abdullahi</strong>, a student of Fountain University and a frontend developer in training.  
+        I create clean, responsive websites using HTML and CSS.  
+        My goal is to grow my skills, earn in dollars, and use tech to build a better future.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A personal website built with HTML & CSS.</p>
+        <a href="#">View Demo</a>
+      </div>
+      <div class="project-card">
+        <h3>Landing Page</h3>
+        <p>A responsive landing page design.</p>
+        <a href="#">View Demo</a>
+      </div>
+      <div class="project-card">
+        <h3>Restaurant Site</h3>
+        <p>A sample website for a restaurant.</p>
+        <a href="#">View Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p> 2025 Onike Abdullahi. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript for Hamburger -->
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
